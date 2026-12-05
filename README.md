@@ -2,11 +2,37 @@
 
 AI ChatBot Platform is a full-stack AI workspace for focused conversations. Users can choose from eight specialist assistants, stream responses as they are generated, revisit saved conversations, and personalize their workspace. Administrators can review aggregate product activity and chatbot performance.
 
-## Dashboard
+## Screenshots
 
-![AI ChatBot Platform dashboard](client/public/screenshots/dashboard.png)
+### Dashboard
 
-<sub>Dashboard view showing the workspace introduction and specialist selection.</sub>
+![Dashboard in dark theme](client/public/screenshots/dashboard-dark.png)
+
+### AI specialists
+
+![AI specialist selection](client/public/screenshots/specialist-selection.png)
+
+### AI chat
+
+![Conversation with the coding assistant](client/public/screenshots/ai-chat.png)
+
+### Profile settings
+
+![Profile and security settings](client/public/screenshots/profile-settings.png)
+
+### Workspace settings
+
+![Workspace preferences](client/public/screenshots/workspace-settings.png)
+
+### Admin dashboard
+
+![Admin analytics overview](client/public/screenshots/admin-analytics.png)
+
+![Chatbot performance and user engagement](client/public/screenshots/chatbot-performance.png)
+
+### Light theme
+
+![Dashboard in light theme](client/public/screenshots/dashboard-light.png)
 
 ## Project overview
 
