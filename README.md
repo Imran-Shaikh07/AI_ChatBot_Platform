@@ -2,6 +2,8 @@
 
 AI ChatBot Platform is a full-stack AI workspace for focused conversations. Users can choose from eight specialist assistants, stream responses as they are generated, revisit saved conversations, and personalize their workspace. Administrators can review aggregate product activity and chatbot performance.
 
+**Live demo:** [AI ChatBot Platform](https://ai-chatbot-platform-q5e0.onrender.com)
+
 ## Screenshots
 
 ### Dashboard
